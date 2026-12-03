@@ -28,7 +28,7 @@ window.DEFAULT_INVITATION_DATA = {
   inviteLine: "joyfully invite you to celebrate the auspicious beginning of our forever",
   couplePhoto: "assets/couple-portrait.jpg",
   coupleCaption: "Two hearts, one sacred promise, blessed by our families",
-  weddingDateISO: "2027-02-07T09:00:00+05:30",
+  weddingDateISO: "2027-02-07T11:00:00+05:30",
   closingLine: "Your presence and blessings mean the world to us",
   rsvp: {
     enabled: true,
@@ -53,7 +53,7 @@ window.DEFAULT_INVITATION_DATA = {
       badge: "Feb 7, 2027",
       name: "Sharnai Party Plot, Bayad",
       address: "Bayad / Varena Road, Bayad, Gujarat 383325, India",
-      eventsSummary: "Engagement Ceremony",
+      eventsSummary: "Engagement Ceremony (11:00 AM)",
       mapQuery: "Sharnai Party Plot, Bayad Varena Road, Bayad, Gujarat 383325, India",
       googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Sharnai+Party+Plot+Bayad+Varena+Road+Bayad+Gujarat+383325",
       appleMapsUrl: "https://maps.apple.com/?q=Sharnai+Party+Plot+Bayad+Varena+Road+Bayad+Gujarat+383325",
@@ -75,7 +75,7 @@ window.DEFAULT_INVITATION_DATA = {
       badge: "Feb 11 & Feb 16, 2027",
       name: "Hotel Vrundavan, Bayad",
       address: "Hotel Vrundavan, Bayad, Gujarat, India",
-      eventsSummary: "Wedding Ceremony (9:00 AM) & Grand Reception",
+      eventsSummary: "Wedding Ceremony (9:00 AM) & Grand Reception (6:00 PM)",
       mapQuery: "Hotel Vrundavan, Bayad, Gujarat, India",
       googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Hotel+Vrundavan+Bayad+Gujarat+India",
       appleMapsUrl: "https://maps.apple.com/?q=Hotel+Vrundavan+Bayad+Gujarat+India",
@@ -96,7 +96,7 @@ window.DEFAULT_INVITATION_DATA = {
       events: [
         {
           time: "11:00 AM",
-          startISO: "2027-02-07T10:00:00+05:30",
+          startISO: "2027-02-07T11:00:00+05:30",
           durationMin: 180,
           title: "Engagement Ceremony",
           icon: "engagement",
@@ -219,8 +219,8 @@ window.DEFAULT_INVITATION_DATA = {
       coverSummary: "Grand Reception",
       events: [
         {
-          time: "Evening · Time TBA",
-          startISO: "2027-02-16T19:00:00+05:30",
+          time: "6:00 PM",
+          startISO: "2027-02-16T18:00:00+05:30",
           durationMin: 180,
           title: "Reception",
           icon: "reception",
