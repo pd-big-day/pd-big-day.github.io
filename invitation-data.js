@@ -95,7 +95,7 @@ window.DEFAULT_INVITATION_DATA = {
       coverSummary: "Engagement Ceremony",
       events: [
         {
-          time: "Time TBA",
+          time: "11:00 AM",
           startISO: "2027-02-07T10:00:00+05:30",
           durationMin: 180,
           title: "Engagement Ceremony",
