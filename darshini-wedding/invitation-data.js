@@ -82,7 +82,7 @@ window.DEFAULT_INVITATION_DATA = {
       coverSummary: "Engagement Ceremony",
       events: [
         {
-          time: "Time TBA",
+          time: "11:00 AM",
           title: "Engagement Ceremony",
           icon: "engagement",
           attire: "Traditional Indian Festive",
